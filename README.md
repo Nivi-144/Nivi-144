@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi 👋, I am Nivedita Sen</h1>
 
 <h3 align="center">Computer Science Undergrad • AI/ML & IoT Developer • Tech Enthusiast</h3>
@@ -23,7 +22,6 @@ My interest lies in **machine learning**, **IoT & embedded systems**, and unders
 - 🎯 Looking for internships in **Software Development, AI/ML, or IoT & Embedded Engineering**
 
 ---
-
 
 ## 🛠️ Skills Overview
 
