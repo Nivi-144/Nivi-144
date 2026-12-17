@@ -98,6 +98,7 @@ Autonomous fire detection and suppression system using MQ-2, MQ-7, MQ-135, DHT11
 📧 [niveditasen14@gmail.com](mailto:niveditasen14@gmail.com)
 🌐 [Portfolio](https://nivi-144.github.io/nivedita-portfolio)
 
+
 <a href="https://linkedin.com/in/nivedita-sen-748237309">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
